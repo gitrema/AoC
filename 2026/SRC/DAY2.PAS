@@ -13,12 +13,10 @@ program Day2;
 uses
     AOC, Crt;
 const
-     { InputFile = 'SRC\2026\INPUT2.TXT'; }
      InputFile = 'SRC\2026\INPUT2.TXT';
 type
-   TColorFreq = array[1..6] of Integer;
+     TColorFreq = array[1..6] of Integer;
 var
-     { TODO: Replace Dummy with your global vars }
      RobotProgram: TCharBuffer;
      ProgramLen: Integer;
 
@@ -35,7 +33,7 @@ var
 
     function Distance(startChar, stopChar: Char): Integer;
     begin
-      Distance := -1; { Carattere non valido o non presente in 'roygbv' }
+      Distance := -1; { Invalid Char or not present in 'roygbv' }
       case startChar of
         'r': case stopChar of
                'o': Distance := 1;
@@ -146,7 +144,6 @@ var
       end
     end;
 
-    { 5935 }
     function SolvePart2: LongInt;
     var
       Freq: TColorFreq;
